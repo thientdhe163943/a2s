@@ -5,8 +5,8 @@ export default {
   ten: 'Asia Accounting Service',
   tenNgan: 'A2S',
   tenPhapLy: 'Công ty TNHH Dịch vụ Kế toán Á Châu A2S',        // tên đầy đủ trên giấy đăng ký doanh nghiệp
-  dienThoai: '058 749 6666',        // ví dụ '0901 234 567'
-  zalo: '058 749 6666',             // số Zalo, ví dụ '0901234567'
+  dienThoai: '096 532 7678',        // ví dụ '0901 234 567'
+  zalo: '096 532 7678',             // số Zalo, ví dụ '0901234567'
   email: '',            // email nhận yêu cầu tư vấn
   diaChi: 'Asia Group Building 3F, Lô 787 khu đô thị Nam Vĩnh Yên, phường Vĩnh Yên, tỉnh Phú Thọ',
   maSoThue: '2500723970',
